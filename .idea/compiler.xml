@@ -34,7 +34,7 @@
         </processorPath>
         <module name="markdown-curator" />
       </profile>
-      <profile name="Annotation profile for vincents-markdown-curator" enabled="true">
+      <profile name="Annotation profile for markdown-curator-template" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
